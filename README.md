@@ -58,7 +58,6 @@ The test uses a copy of the icon list and needs no file of the game. It writes a
 
     test_map_icons.exe <new file>
 
-`test_map.c` is for an older version of the add-on and cannot be built with the current source.
 
 ## Licence
 
