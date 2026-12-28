@@ -34,7 +34,7 @@ The first number is the icon of the game, for example 7 for a barber. After it c
 
 **Showing the icons.** After each frame we check that all icons are there, because loading a save or starting a new game removes them. We add missing ones with the functions of the game, `CRadar::SetShortRangeCoordBlip` and `CRadar::SetBlipSprite`. As for the other shops, the radar shows an icon only when it is near.
 
-**Saves.** The game writes its icons to the save file. We mark ours as unused while a save is written and put them back afterwards, so a save is the same as without this add-on. If we cannot change the place where the game saves the icons, we add none.
+**Saves.** The icons of the game are written to the save file. We mark ours as unused while a save is written and put them back afterwards, so a save is the same as without this add-on. If we cannot change the place where the game saves the icons, we add none.
 
 ### Addresses in gta_sa.exe 1.0 US
 
@@ -54,7 +54,7 @@ Put the `bin` folder of [llvm-mingw](https://github.com/mstorsjo/llvm-mingw) in 
 
     sh build.sh
 
-The test uses a copy of the icon list and needs no file of the game. It writes a settings file at the path that you give it:
+The test uses a copy of the icon list. No file of the game is necessary. A settings file is written at the path that you give:
 
     test_map_icons.exe <new file>
 
